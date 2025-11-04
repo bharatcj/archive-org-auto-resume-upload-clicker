@@ -72,5 +72,3 @@ Issues and PRs welcome! Please keep the snippet dependency-free, tiny, and runna
 ## License
 
 MIT
-That’s it—once you paste the two files (`auto-resume-upload.js` and `README.md`) your repo is share-ready.
-```
