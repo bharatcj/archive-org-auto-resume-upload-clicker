@@ -4,7 +4,7 @@ Clicks a “Resume Uploading” button automatically whenever it becomes visible
 
 > Selector targeted by default:  
 > `button.blue_button.font14.js-uploader-resume_upload`  
-> Change it in the code if your site uses a different selector.
+> Change it in the code if the site uses a different selector.
 
 ---
 
@@ -51,7 +51,7 @@ javascript:(()=>{const e='button.blue_button.font14.js-uploader-resume_upload';l
   ```
   const targetSel = 'button.blue_button.font14.js-uploader-resume_upload'
   ```
-* If your page needs a slower cadence, increase `cooldown` (ms).
+* If the page needs a slower cadence, increase `cooldown` (ms).
 
 ---
 
